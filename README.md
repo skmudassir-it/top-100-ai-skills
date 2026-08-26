@@ -17,6 +17,11 @@ Curated datasets of **100 AI skills per domain**, organized for anyone building 
 | **Healthcare** | [`healthcare/prompt.csv`](healthcare/prompt.csv) | Clinical Documentation · Diagnostics Support · Patient Communication · Medical Research · Scheduling & Ops · Billing & Coding · Compliance & Privacy |
 | **E-commerce & Retail** | [`ecommerce-retail/prompt.csv`](ecommerce-retail/prompt.csv) | Product Listings & Catalog · Pricing & Promotions · Inventory & Demand Forecasting · Personalization & Recommendations · Reviews & Feedback · Merchandising · Fulfillment & Logistics |
 | **Operations & Supply Chain** | [`operations-supply-chain/prompt.csv`](operations-supply-chain/prompt.csv) | Demand Planning · Procurement & Sourcing · Warehouse & Inventory · Logistics & Routing · Quality Control · Vendor Management · Process Automation |
+| **Engineering & Development** | [`engineering/prompt.csv`](engineering/prompt.csv) | Code Generation · Debugging & Testing · Code Review · DevOps & CI/CD · Documentation · Architecture & Design · Legacy Modernization |
+| **Data & Analytics** | [`data-analytics/prompt.csv`](data-analytics/prompt.csv) | Data Cleaning & Prep · Exploratory Analysis · Visualization & Dashboards · Predictive Modeling · SQL & Query Generation · Data Engineering · Reporting & Storytelling |
+| **Finance & Accounting** | [`finance-accounting/prompt.csv`](finance-accounting/prompt.csv) | Bookkeeping & Reconciliation · Financial Modeling · Forecasting & Budgeting · Invoicing & AP/AR · Audit & Risk · Tax & Reporting · Investment Analysis |
+| **Product Management** | [`product/prompt.csv`](product/prompt.csv) | Discovery & User Research · Roadmapping · Requirements & Specs · Prioritization · Analytics & Experimentation · Release & Launch · Stakeholder Communication |
+| **Design & Creative** | [`design-creative/prompt.csv`](design-creative/prompt.csv) | Image Generation · Video & Motion · UI/UX Design · Branding & Identity · Copy & Concepting · Audio & Voice · Asset Management |
 
 Each scope also has a [`categories/`](business/categories/) folder with one CSV per category.
 
@@ -46,8 +51,8 @@ cat marketing/categories/seo.csv
 
 ## Stats
 
-- **900 total skills** (9 scopes × 100)
-- **63 category files** across scopes
+- **1,400 total skills** (14 scopes × 100)
+- **98 category files** across scopes
 - Every row validated: no duplicates, no empty fields
 
 ## Structure
@@ -63,5 +68,10 @@ top-100-ai-skills/
 ├── education/                (prompt.csv + categories/)
 ├── healthcare/               (prompt.csv + categories/)
 ├── ecommerce-retail/         (prompt.csv + categories/)
-└── operations-supply-chain/  (prompt.csv + categories/)
+├── operations-supply-chain/  (prompt.csv + categories/)
+├── engineering/              (prompt.csv + categories/)
+├── data-analytics/           (prompt.csv + categories/)
+├── finance-accounting/       (prompt.csv + categories/)
+├── product/                  (prompt.csv + categories/)
+└── design-creative/          (prompt.csv + categories/)
 ```

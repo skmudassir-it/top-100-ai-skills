@@ -1,0 +1,3 @@
+Name,Description,Install Command,Category,Downloads
+video-downloader,"Downloads videos from YouTube and other platforms for offline viewing, editing, or archival. Handles various formats and quality options.",npx claude-code-templates@latest --skill=media/video-downloader --yes Copy,media,2341
+image-enhancer,"Improves the quality of images, especially screenshots, by enhancing resolution, sharpness, and clarity. Perfect for preparing images for presentations, documentation, or social media posts.",npx claude-code-templates@latest --skill=media/image-enhancer --yes Copy,media,180

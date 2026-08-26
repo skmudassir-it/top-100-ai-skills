@@ -1,0 +1,2 @@
+Name,Description,Install Command,Category,Downloads
+supabase-postgres-best-practices,"Postgres performance optimization and best practices from Supabase. Use this skill when writing, reviewing, or optimizing Postgres queries, schema designs, or database configurations.",npx claude-code-templates@latest --skill=database/supabase-postgres-best-practices --yes Copy,database,157

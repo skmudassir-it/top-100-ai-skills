@@ -1,0 +1,2 @@
+Name,Description,Install Command,Category,Downloads
+api-security-best-practices,"""Implement secure API design patterns including authentication, authorization, input validation, rate limiting, and protection against common API vulnerabilities""",npx claude-code-templates@latest --skill=security/api-security-best-practices --yes Copy,security,97

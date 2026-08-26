@@ -13,6 +13,10 @@ Curated datasets of **100 AI skills per domain**, organized for anyone building 
 | **Marketing** | [`marketing/prompt.csv`](marketing/prompt.csv) | Strategy & Research · Content Creation · Social Media · SEO · Email Marketing · Paid Advertising · Analytics & Growth |
 | **Customer Support** | [`customer-support/prompt.csv`](customer-support/prompt.csv) | Ticket Management · Chatbots & Automation · Self-Service & Knowledge · Agent Assistance · Customer Experience · Omnichannel & Tooling |
 | **HR & Talent** | [`hr-talent/prompt.csv`](hr-talent/prompt.csv) | Recruitment & Sourcing · Screening & Assessment · Onboarding & Training · Performance & Engagement · People Analytics · Employee Experience & Ops · DEI & Culture |
+| **Education** | [`education/prompt.csv`](education/prompt.csv) | Curriculum Design · Lesson & Content Creation · Assessment & Grading · Tutoring & Personalization · Student Analytics · Course Ops & Admin · Corporate L&D |
+| **Healthcare** | [`healthcare/prompt.csv`](healthcare/prompt.csv) | Clinical Documentation · Diagnostics Support · Patient Communication · Medical Research · Scheduling & Ops · Billing & Coding · Compliance & Privacy |
+| **E-commerce & Retail** | [`ecommerce-retail/prompt.csv`](ecommerce-retail/prompt.csv) | Product Listings & Catalog · Pricing & Promotions · Inventory & Demand Forecasting · Personalization & Recommendations · Reviews & Feedback · Merchandising · Fulfillment & Logistics |
+| **Operations & Supply Chain** | [`operations-supply-chain/prompt.csv`](operations-supply-chain/prompt.csv) | Demand Planning · Procurement & Sourcing · Warehouse & Inventory · Logistics & Routing · Quality Control · Vendor Management · Process Automation |
 
 Each scope also has a [`categories/`](business/categories/) folder with one CSV per category.
 
@@ -42,8 +46,8 @@ cat marketing/categories/seo.csv
 
 ## Stats
 
-- **500 total skills** (5 scopes × 100)
-- **34 category files** across scopes
+- **900 total skills** (9 scopes × 100)
+- **63 category files** across scopes
 - Every row validated: no duplicates, no empty fields
 
 ## Structure
@@ -51,9 +55,13 @@ cat marketing/categories/seo.csv
 ```
 top-100-ai-skills/
 ├── README.md
-├── business/            (prompt.csv + categories/)
-├── sales/               (prompt.csv + categories/)
-├── marketing/           (prompt.csv + categories/)
-├── customer-support/    (prompt.csv + categories/)
-└── hr-talent/           (prompt.csv + categories/)
+├── business/                 (prompt.csv + categories/)
+├── sales/                    (prompt.csv + categories/)
+├── marketing/                (prompt.csv + categories/)
+├── customer-support/         (prompt.csv + categories/)
+├── hr-talent/                (prompt.csv + categories/)
+├── education/                (prompt.csv + categories/)
+├── healthcare/               (prompt.csv + categories/)
+├── ecommerce-retail/         (prompt.csv + categories/)
+└── operations-supply-chain/  (prompt.csv + categories/)
 ```

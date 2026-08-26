@@ -22,6 +22,7 @@ Curated datasets of **100 AI skills per domain**, organized for anyone building 
 | **Finance & Accounting** | [`finance-accounting/prompt.csv`](finance-accounting/prompt.csv) | Bookkeeping & Reconciliation · Financial Modeling · Forecasting & Budgeting · Invoicing & AP/AR · Audit & Risk · Tax & Reporting · Investment Analysis |
 | **Product Management** | [`product/prompt.csv`](product/prompt.csv) | Discovery & User Research · Roadmapping · Requirements & Specs · Prioritization · Analytics & Experimentation · Release & Launch · Stakeholder Communication |
 | **Design & Creative** | [`design-creative/prompt.csv`](design-creative/prompt.csv) | Image Generation · Video & Motion · UI/UX Design · Branding & Identity · Copy & Concepting · Audio & Voice · Asset Management |
+| **Legal & Compliance** | [`legal-compliance/prompt.csv`](legal-compliance/prompt.csv) | Contract Drafting · Contract Review & Redlining · Legal Research · Regulatory Compliance · IP & Trademarks · Privacy & Data Protection · Litigation Support |
 
 Each scope also has a [`categories/`](business/categories/) folder with one CSV per category.
 
@@ -51,8 +52,8 @@ cat marketing/categories/seo.csv
 
 ## Stats
 
-- **1,400 total skills** (14 scopes × 100)
-- **98 category files** across scopes
+- **1,500 total skills** (15 scopes × 100)
+- **105 category files** across scopes
 - Every row validated: no duplicates, no empty fields
 
 ## Structure
@@ -73,5 +74,6 @@ top-100-ai-skills/
 ├── data-analytics/           (prompt.csv + categories/)
 ├── finance-accounting/       (prompt.csv + categories/)
 ├── product/                  (prompt.csv + categories/)
-└── design-creative/          (prompt.csv + categories/)
+├── design-creative/          (prompt.csv + categories/)
+└── legal-compliance/         (prompt.csv + categories/)
 ```

@@ -1,3 +1,0 @@
-Name,Description,Install Command,Category,Downloads
-Hyperframes,"The HyperFrames skill is a set of best practices and domain knowledge for AI coding agents that teaches them to create, preview, and render high-quality videos by writing plain HTML, CSS, and JavaScript compositions using the open-source HyperFrames framework from HeyGen.",npx skills add heygen-com/hyperframes Copy,video,3014
-Remotion,"The Remotion skill is a set of best practices and domain knowledge for AI coding agents (like Claude Code or Cursor) that helps them generate high-quality, React-based videos programmatically using the Remotion framework.",npm i --save-exact remotion@4.0.462 @remotion/cli@4.0.462 Copy,video,3001

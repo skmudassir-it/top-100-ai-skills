@@ -1,0 +1,11 @@
+Name,Description,Category,Use Case,Tools/Platforms
+Email sequence building,"Design nurture, onboarding and winback sequences.",Email Marketing,Automate the funnel,"Klaviyo, HubSpot, Customer.io"
+Subject line optimization,Generate and A/B test high-open subject lines.,Email Marketing,Get opened,"Phrasee, Litmus, ChatGPT"
+Send time optimization,Predict optimal send times per subscriber.,Email Marketing,Maximize engagement,"Klaviyo, Mailchimp, Seventh Sense"
+Segmentation automation,Build dynamic segments from behavior and engagement.,Email Marketing,"Right message, right person","Klaviyo, Braze, Iterable"
+Deliverability monitoring,"Monitor spam complaints, bounces and inbox placement.",Email Marketing,Land in the inbox,"Litmus, GlockApps, Mailreach"
+Abandoned cart flows,Generate and optimize cart recovery email flows.,Email Marketing,Recover lost revenue,"Klaviyo, Omnisend, Shopify"
+Email personalization,Insert dynamic content based on customer data.,Email Marketing,Feel one-to-one at scale,"Braze, Klaviyo, Iterable"
+Lifecycle email mapping,Map emails to every customer lifecycle stage.,Email Marketing,Guide every stage,"HubSpot, Braze, Customer.io"
+Email copy localization,Translate and adapt email copy for global audiences.,Email Marketing,Go global with email,"DeepL, Unbabel, ChatGPT"
+Preference center management,Build and maintain subscriber preference centers.,Email Marketing,Respect and retain subscribers,"Klaviyo, HubSpot, Mailchimp"

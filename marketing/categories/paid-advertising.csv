@@ -1,0 +1,11 @@
+Name,Description,Category,Use Case,Tools/Platforms
+Campaign structure automation,"Generate account structures (campaigns, ad groups, keywords).",Paid Advertising,"Launch fast, organized","Google Ads AI, Optmyzr, AdEspresso"
+Audience targeting insights,Analyze audience performance to refine targeting.,Paid Advertising,Spend where it converts,"Meta Ads AI, Google Ads, Triple Whale"
+Ad creative testing frameworks,"Design creative testing matrices (angles, formats, hooks).",Paid Advertising,Find winning creatives,"Meta Ads, AdEspresso, ChatGPT"
+Bid optimization automation,Automate bids toward CPA or ROAS targets.,Paid Advertising,Let AI manage the bids,"Google Ads Smart Bidding, Meta, Optmyzr"
+Budget pacing analysis,Track daily spend pacing against campaign goals.,Paid Advertising,Never blow the budget,"Optmyzr, Google Ads, Triple Whale"
+Landing page matching,Ensure ad-to-landing-page message match for quality score.,Paid Advertising,"Lower costs, higher conversions","Unbounce, ChatGPT, Instapage"
+Negative keyword mining,Find search terms to negate to stop wasted spend.,Paid Advertising,Cut wasted clicks,"Google Ads, SpyFu, SEMrush"
+Retargeting list building,Build and segment retargeting audiences by intent.,Paid Advertising,Bring them back,"Meta Ads, Google Ads, AdRoll"
+Performance anomaly detection,Alert on sudden campaign metric changes.,Paid Advertising,Catch problems in hours,"Triple Whale, Optmyzr, Improvado"
+Attribution analysis,Understand which ads and touchpoints drive conversions.,Paid Advertising,Credit where due,"Triple Whale, Rockerbox, Google Analytics"

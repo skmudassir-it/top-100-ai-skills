@@ -1,0 +1,12 @@
+Name,Description,Category,Use Case,Tools/Platforms
+Predictive churn risk scoring,Flag accounts at risk of churning using usage and engagement data.,Account Management,Proactively save at-risk accounts,"Gainsight, ChurnZero, Totango"
+Expansion revenue modeling,Identify upsell and cross-sell opportunities from product usage patterns.,Account Management,Grow existing accounts systematically,"Gainsight, Salesforce, Gong"
+Renewal forecasting,Predict renewal likelihood and surfacing blockers early in the cycle.,Account Management,Protect recurring revenue,"ChurnZero, Vitally, Clari"
+Customer health scoring,"Aggregate product, support and sentiment signals into a single health score.",Account Management,Focus CS time on the accounts that need it,"Gainsight, Vitally, Planhat"
+Sentiment analysis on account communication,"Analyze emails, calls and tickets for customer sentiment shifts.",Account Management,Catch dissatisfaction before it escalates,"Gong, Qualtrics, Sprinklr"
+Usage-based expansion triggers,Detect feature adoption patterns that precede expansion deals.,Account Management,Sell usage expansions when the data says so,"Amplitude, Pendo, Productboard"
+Automated account summaries,Generate pre-meeting briefs from all historical touchpoints.,Account Management,Walk into every meeting prepared,"Gong, Mem, Fireflies"
+QBR automation,Draft quarterly business review decks from live metrics automatically.,Account Management,Scale executive reporting,"Gong, Beautiful.ai, Highspot"
+NPS and feedback mining,Analyze survey responses to surface themes and risks across the book of business.,Account Management,Turn feedback into retention actions,"Qualtrics, Medallia, Delighted"
+Contract renewal negotiation prep,Summarize contract history and benchmark renewal terms before negotiation.,Account Management,Negotiate renewals with leverage,"Clari, Salesforce, Pocus"
+Partner ecosystem coordination,Coordinate co-selling with partners and track partner-sourced pipeline.,Account Management,Win through the channel,"PartnerStack, Impact, Salesforce"

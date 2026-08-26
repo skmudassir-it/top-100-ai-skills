@@ -1,3 +1,0 @@
-Name,Description,Install Command,Category,Downloads
-firecrawl,"Reliable web scraping, search, browser automation, and interaction",npx -y firecrawl-cli@latest init --all --browser Copy,workflow-automation,2969
-planning-with-files,"Transforms workflow to use Manus-style persistent markdown files for planning, progress tracking, and knowledge storage. Use when starting complex tasks, multi-step projects, research tasks, or when the user mentions planning, organizing work, tracking progress, or wants structured output.",npx claude-code-templates@latest --skill=workflow-automation/planning-with-files --yes Copy,workflow-automation,87

@@ -1,0 +1,12 @@
+Name,Description,Category,Use Case,Tools/Platforms
+Lead scoring automation,Rank inbound and outbound leads by likelihood to convert using predictive models and behavioral signals.,Prospecting & Lead Gen,Prioritize follow-up on high-intent leads,"HubSpot, Salesforce Einstein, 6sense"
+Ideal Customer Profile (ICP) modeling,Build data-driven ICPs from closed-won deals to focus outbound targeting.,Prospecting & Lead Gen,Target accounts that look like your best customers,"Gong, ZoomInfo, Clay"
+Firmographic & technographic enrichment,"Enrich lead records with company size, industry, tech stack and budget signals.",Prospecting & Lead Gen,Personalize outreach with account context,"ZoomInfo, Apollo, Clearbit"
+Intent data monitoring,"Track buying signals (job changes, funding, content engagement) to time outreach.",Prospecting & Lead Gen,Reach prospects when they are actively researching,"6sense, Bombora, Intentify"
+Automated outbound sequencing,"Orchestrate multi-channel cadences (email, call, LinkedIn) that adapt to prospect behavior.",Prospecting & Lead Gen,Scale outbound without losing personalization,"Outreach, Salesloft, Instantly"
+AI-powered prospecting lists,Generate targeted account and contact lists from natural-language criteria.,Prospecting & Lead Gen,"Build 1,000-row lists in minutes","Clay, PhantomBuster, Apollo"
+Lookalike audience creation,Model existing customers to find similar prospects across channels.,Prospecting & Lead Gen,Expand TAM with high-similarity accounts,"LinkedIn, Meta Ads, 6sense"
+Buyer journey mapping,Map prospect touchpoints and content consumption to the buying stage.,Prospecting & Lead Gen,Deliver the right message at the right stage,"Gong, HubSpot, PathFactory"
+Trigger event alerts,"Monitor life events (funding rounds, leadership changes, new office) as sales triggers.",Prospecting & Lead Gen,Reach out at the perfect moment,"Bombora, Owler, SalesIntel"
+Website visitor identification,De-anonymize site visitors and route them to sales with behavioral context.,Prospecting & Lead Gen,Convert anonymous traffic into pipeline,"6sense, RB2B, Metadata"
+Referral program automation,Build AI-driven referral funnels that identify happy customers and incentivize introductions.,Prospecting & Lead Gen,Turn customers into a sales channel,"ReferralRock, Ambassador, Friendbuy"

@@ -1,3 +1,0 @@
-Name,Description,Install Command,Category,Downloads
-react-best-practices,"Comprehensive React and Next.js performance optimization guide with 40+ rules for eliminating waterfalls, optimizing bundles, and improving rendering. Use when optimizing React apps, reviewing performance, or refactoring components.",npx claude-code-templates@latest --skill=web-development/react-best-practices --yes Copy,web-development,2098
-web-performance-optimization,"""Optimize website and web application performance including loading speed, Core Web Vitals, bundle size, caching strategies, and runtime performance""",npx claude-code-templates@latest --skill=web-development/web-performance-optimization --yes Copy,web-development,102

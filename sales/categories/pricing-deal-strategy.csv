@@ -1,0 +1,12 @@
+Name,Description,Category,Use Case,Tools/Platforms
+Dynamic pricing recommendations,Suggest optimal pricing per deal based on history and context.,Pricing & Deal Strategy,Win more without leaving money on the table,"Vendavo, Pricefx, Salesforce"
+Discount analytics,Analyze discounting patterns to prevent margin erosion.,Pricing & Deal Strategy,Protect margins intelligently,"Clari, DealHub, Tableau"
+Deal structure optimization,"Recommend packaging, bundles and terms that increase win probability.",Pricing & Deal Strategy,Structure deals that close,"ChatGPT, Salesforce CPQ, Pocus"
+Renewal uplift modeling,Model price increases and expansion offers for renewals.,Pricing & Deal Strategy,Raise prices with confidence,"Clari, ChurnZero, RevOps tools"
+Competitive pricing benchmarking,Benchmark your pricing against market and competitor data.,Pricing & Deal Strategy,Stay competitive and profitable,"Pricefx, Klue, Vendavo"
+Quote-to-close analysis,Analyze which quote variations drive the highest close rates.,Pricing & Deal Strategy,Quote smarter every time,"PandaDoc, DealHub, Salesforce"
+Net revenue retention optimization,Model levers that improve NRR through pricing and expansion.,Pricing & Deal Strategy,Grow revenue from the base,"Clari, Vitally, Planhat"
+Enterprise deal structuring,"Generate multi-year, multi-product enterprise deal frameworks.",Pricing & Deal Strategy,Win the complex deals,"Salesforce CPQ, DealHub, ChatGPT"
+Payment term optimization,Recommend payment terms that balance cash flow and win rate.,Pricing & Deal Strategy,Close deals and keep cash flowing,"DealHub, Salesforce, RevOps tools"
+Bundle and packaging research,Analyze which bundles resonate with which segments.,Pricing & Deal Strategy,Package products that sell themselves,"Tableau, Pricefx, ChatGPT"
+Cross-sell recommendation engine,Recommend complementary products based on purchase history and usage.,Pricing & Deal Strategy,Grow average deal size,"Amazon Personalize, Salesforce, Dynamic Yield"
